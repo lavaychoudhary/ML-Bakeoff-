@@ -1,0 +1,9 @@
+# Ignore virtual environments
+venv/
+env/
+
+# Ignore Jupyter checkpoint files
+.ipynb_checkpoints/
+
+# Ignore OS-generated files
+.DS_Store
